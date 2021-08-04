@@ -1,0 +1,1 @@
+The Agenda for the August 12, 2021 meeting at 9:00am (UTC-5) can be found here: https://hackmd.io/Rc7ayyHHRAewlwfAm1JyYA
