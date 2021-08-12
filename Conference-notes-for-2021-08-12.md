@@ -126,7 +126,7 @@
     - `jcat` shell alias which wraps around `python -m json.tool`:
         jcat () {
             for i in "$@"; do
-                python -mjson.tool $i | less
+                python -mjson.tool $i | less;
             done
         }
 
