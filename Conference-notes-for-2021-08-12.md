@@ -123,7 +123,13 @@
     - Robert: occurences of XALT causing trouble with user programs has happened
         - all known occurences have been fixed
 - Robert: handy tool to inspect JSON records produced by XALT
-    - `jcat` shell alias which wraps around `python -m json.tool`
+    - `jcat` shell alias which wraps around `python -m json.tool`:
+        jcat () {
+            for i in "$@"; do
+                python -mjson.tool $i | less
+            done
+        }
+
 - Brian: how do you deal with mix of compilers/versions?
     - seen occurences of trouble when preloaded library (like XALT) was built with different compiler than software being tracked
         - same symbol used by different compilers
