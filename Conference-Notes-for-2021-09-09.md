@@ -15,7 +15,7 @@
 - Robert McLay (TACC)
 - Kenneth Hoste (HPC-UGent)
 - Amit Ruhela (TACC)
-- Ben Fult50on (Indiana University)
+- Ben Fulton (Indiana University)
 - Kevin Manalo (Georgia Tech PACE)
 - ngregg?
 - Fang Liu (GATECH)
