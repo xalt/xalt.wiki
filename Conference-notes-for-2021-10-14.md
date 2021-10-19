@@ -12,7 +12,7 @@
 * Kenneth Hoste (HPC-UGent)
 * Lisa Childers (ANL)
 * Ben Fulton (Indiana University)
-* Wesley You (???)
+* Zhi-Qiang (Wesley) You (OSC)
 * Amit Ruhela (TACC)
 * Kevin Manalo (Georgia Tech)
 
