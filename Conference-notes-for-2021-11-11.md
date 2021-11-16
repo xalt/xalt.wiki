@@ -4,8 +4,10 @@ Tracing script tell you
 * What compilers were used? For Intel compilers, mpicc calls mpiicc
 * Where are the files stored?
 * The script makes sure if link Record is doing the right thing.
+
 Tracing Features on Frontera
-No tracing on login Node
+
+* No tracing on login Node
 * myinit and myfini are two functions that get called before and after an application executes.
 * 0/1 says that tracing is done on task0 among one task. This second attribute after "/" shows job size (Number of Tasks). The first attribute is always zero as Xalt traces from task 0 only.
 * No start record for a small size job. However, the end record will be there.
