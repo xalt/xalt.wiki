@@ -17,7 +17,7 @@
 * Robert McLay (TACC)
 * Kenneth Hoste (HPC-UGent)
 * Amit Ruhela (TACC)
-* Bel Fulton (Indiana University)
+* Ben Fulton (Indiana University)
 * Brian Toonen (Argonne National Lab)
 * Lisa Childers (Argonne National Lab)
 * Hyun Choi (Gatech)
