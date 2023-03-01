@@ -1,3 +1,3 @@
 The next meeting will be on 2023-03-16 at 15:00 UTC (10:00 Central) and the Agenda can be found here:
 
-https://hackmd.io/mtSV_EoDQxes5YngHQefiw
+https://hackmd.io/SkzOLl7nQnGye193A3csbA
