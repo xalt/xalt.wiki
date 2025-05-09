@@ -1,4 +1,3 @@
-The next meeting will be on 2025-01-23 at 16:00 UTC (10:00 US Central) and the Agenda can be found here:
+The next meeting will be on 2025-05-15 at 15:00 UTC (10:00 US Central) and the Agenda can be found here:
 
-
-https://hackmd.io/q_gbyg2UQQ6Ar6gVk0dq1A
+https://hackmd.io/y37pbILBTTCckNCzDrE1Sw
