@@ -1,2 +1,10 @@
-There will be a meeting in December.  The date to be determined later.
+Date : Dec 18, 2025
+
+Attendees
+
+
+Agenda
+
+
+Next Meeting : 01/15/2026
 
