@@ -5,3 +5,6 @@
 - Q/A
 - XALT 3.2.3 released
 - PR 72: (Unix Domain Sockets) Ready for Merge?
+
+## Next Meeting:
+- April 16, 2026
