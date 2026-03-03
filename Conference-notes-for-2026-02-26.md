@@ -7,4 +7,4 @@
 - PR 72: (Unix Domain Sockets) Ready for Merge?
 
 ## Next Meeting:
-- April 16, 2026
+- March 19, 2026
